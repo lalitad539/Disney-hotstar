@@ -1,0 +1,113 @@
+*{
+    margin:0%;
+    padding:0;
+    font-family: 'poppins',sans-serif;
+    box-sizing: border-box;
+
+}
+body{
+    background-image: linear-gradient(rgba(49, 44, 44, 0.8)),url(images/R.jpeg);
+    background-position: auto;
+    background-size:100%;
+    background-repeat: no-repeat;
+    /* filter: blur(8px);
+  -webkit-filter: blur(8px); */
+}
+.logo{
+    width: 150px;
+    margin-top: 18px;
+
+}
+.header{
+    height: 10%;
+}
+.movie-details{
+    margin:3% 0;
+
+}
+.left-box{
+    color: #fff;
+}
+.casting img{
+    height: 40px;
+    width: 40px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+.left-box a{
+        text-decoration: none !important;
+    border-radius: 30px;
+    padding: 7px 10px;
+    margin-top: 25px;
+    margin-right: 10px;
+    color: aliceblue;
+    background: #107afd;
+    font-weight: 600;
+    display: inline-block;
+
+}
+.download-btn{
+    border: 1px solid #fff !important;
+    background: transparent !important;
+}
+.fa{
+    margin: 0.5px;
+}
+.movie-img{
+    height: 350px;
+    box-shadow: -4px 4px 5px 0 #000;
+}
+.series h3{
+    color: #fff;
+    margin-top: 10px;
+
+}
+.series img{
+    width: 100%;
+    margin-top: 0px;
+    box-shadow: -4px 4px 5px 0 #000;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.series img:hover{
+  background-color: rgb(79, 84, 79);
+  transition: transform 0.5s; /* Animation */
+}
+
+ .footer{
+    margin-top: 150px;
+    padding: 100px 15% ;
+    width: 100%;
+    background: #9c9696;
+    color: #efefef;
+    display: flex;
+
+}
+
+
+
+.sidebar {
+  height: 100%;
+  width: 150px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #504e4e;
+  overflow-x: hidden;
+  padding-top: 10%;
+  opacity: 0.6;
+}
+
+.sidebar a {
+  padding: 6px 8px 6px 6px;
+  text-decoration: none;
+  font-size: 20px;
+  color: #dddada;
+  display: block;
+}
+
+.sidebar a:hover {
+  color: #f1f1f1;
+  text-decoration: none;
+}
